@@ -10,15 +10,13 @@ source myenv/bin/activate
 pip install -e . 
 ```
 
-The following is a minimal script to run the code using the measurements in 
+The following is a minimal script to run the code using the measurements in the file [qutip_measurements.json](scripts/qutip_measurements.json). 
 ```python
 import json
 import numpy as np
 
 ### Load data
-file = "qutip_measurements.json"
-
-with open(file, 'r') as f:
+with open("qutip_measurements.json", 'r') as f:
     obj = json.load(f)
 
 measurements = obj["measurements"]["IIIXIIII"]
@@ -42,7 +40,7 @@ The script generates an animation showing how the forecasting and certification 
 
 ## License
 
-Apache 2.0.
+Apache 2.0
 
 ## Contributors and acknowledgements
 

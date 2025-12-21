@@ -42,11 +42,7 @@ The script generates an animation showing how the forecasting and certification 
 
 ## License
 
-This project uses two different licenses:
-
-- Apache 2.0 for all code.
-- CC BY 4.0 for instances and raw data.
-
+Apache 2.0.
 
 ## Contributors and acknowledgements
 

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools", "wheel", "torch"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extrapolation-algorithms"
+version = "0.1.0"
+description = "Algorithm for extrapolation in quantum time evolution"
+authors = [{name="Victor Valls", email="victor.valls@ibm.com"}]
+readme = "README.md"
+license = {text = "TBD"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch",
+    "matplotlib",
+    "cvxpy",
+    "tqdm",
+]
+
+[too.poetry]
+name = "extrapolation_algorithms_minimal"
+packages = [
+    {include = "algorithms", from = "src"},
+    {include = "certification", from = "src"},
+]
+
+#[tool.setuptools]
+#package-dir = {"" = "src"}
+
+[tools.setuptools.packages.find]
+where = ["src"]
+
